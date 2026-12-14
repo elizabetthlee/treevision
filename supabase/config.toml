@@ -1,0 +1,4 @@
+project_id = "treevision"
+
+[functions.detect-trees]
+verify_jwt = false
